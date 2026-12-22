@@ -1,0 +1,7 @@
+# Copyrighted ROM images and generated patched output
+*.md
+!README.md
+
+# Python bytecode
+__pycache__/
+*.py[cod]
